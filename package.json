@@ -1,0 +1,16 @@
+{
+  "name": "driver-line-chatbot",
+  "version": "1.0.0",
+  "description": "業務委託ドライバー向けFAQチャットボット(LINE公式アカウント)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^9.4.1",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
